@@ -1,0 +1,13 @@
+name: untitled1
+version: '1.0-SNAPSHOT'
+main: org.test.untitled1.RankPlugin
+api-version: '1.21'
+
+commands:
+  createrank:
+    description: "Creates a rank"
+    usage: "/createrank [name] [color plain [col1] | grad [col1] [col2]] [perms]"
+
+  setrank:
+    description: "Sets a rank"
+    usage: "/setrank [name] [rank]"
